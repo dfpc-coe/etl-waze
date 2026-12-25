@@ -10,11 +10,16 @@
 
 ## Version History
 
+### Pending Release
+
+### v1.5.0 - 2026-12-25
+
+- :arrow_up: Update `@tak-ps/node-safeurl` to v1.11.0 - guards the connect address against DNS rebinding and drops credential headers on a cross-origin redirect
+- :rocket: Pass the tag name to the release workflow through the environment & add a `.dockerignore`
+
 ### v1.4.0
 
 - :arrow_up: Update Core Dependencies
-
-### Pending Release
 
 ### v1.3.0 - 2026-11-17
 
@@ -36,4 +41,3 @@
 - :tada: Ingest Waze for Cities partner feed - Alerts as Points, Jams & Irregularities as Lines
 - :tada: Require `WAZE_PARTNER_ID` & `WAZE_TOKEN` environment, `WAZE_TYPE` selects the collection & output schema per Layer, minimum alert reliability
 - :tada: Add `capabilities.json`
-
